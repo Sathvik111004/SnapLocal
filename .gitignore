@@ -1,0 +1,29 @@
+# Dependency directories
+node_modules/
+
+# Environment variables and secrets
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+
+# Production build outputs
+dist/
+build/
+
+# IDE/Editor config files
+.vscode/
+.idea/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+
+# macOS metadata files
+.DS_Store
+
+# Local backup sandbox database files
+contact_submissions.json
+server/contact_submissions.json
